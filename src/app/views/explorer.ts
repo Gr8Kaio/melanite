@@ -120,6 +120,7 @@ export class FileExplorerView extends ItemView {
     if (isFolder) {
       const icon = self.createDiv('tree-item-icon collapse-icon');
       setIcon(icon, open ? 'chevron-down' : 'chevron-right');
+      setIcon(self.createDiv('tree-item-icon folder-icon'), open ? 'folder-open' : 'folder');
     }
     const name = file instanceof TFile && file.extension === 'md' ? file.basename : file.name;
     self.createDiv({ cls: 'tree-item-inner', text: name });

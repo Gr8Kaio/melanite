@@ -311,6 +311,8 @@ input:focus, textarea:focus, select:focus { border-color: var(--interactive-acce
 .tree-item-inner { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .collapse-icon { display: flex; color: var(--text-faint); }
 .collapse-icon .svg-icon { width: 14px; height: 14px; }
+.folder-icon { display: flex; color: var(--text-muted); }
+.folder-icon .svg-icon { width: 14px; height: 14px; }
 .nav-file-tag { font-size: 10px; text-transform: uppercase; padding: 0 4px; border-radius: var(--radius-s); background: var(--background-modifier-hover); color: var(--text-faint); }
 
 /* ---------------------------------------------------------------- editor */
